@@ -2,6 +2,12 @@
 
 A full-stack task management application built using the MERN stack (MongoDB, Express.js, React.js, and Node.js). TaskFlow helps users create, organize, update, and track their daily tasks through a modern dashboard.
 
+## Live Demo
+
+**Live Application:** https://task-flow-kohl-eta.vercel.app/
+
+**GitHub Repository:** https://github.com/2300040348ece-cmd/TaskFlow
+
 ## Features
 
 - Create new tasks with title, description, priority, and due date.
@@ -40,6 +46,11 @@ A full-stack task management application built using the MERN stack (MongoDB, Ex
 - MongoDB
 - Mongoose
 
+**Deployment**
+- Vercel – Frontend hosting
+- Render – Backend hosting
+- MongoDB Atlas – Cloud database
+
 ## Project Structure
 
 ```text
@@ -72,11 +83,12 @@ TaskFlow/
 ## Installation and Setup
 
 ### Prerequisites
+
 - Node.js and npm
 - MongoDB Atlas account or local MongoDB
 - Git
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/2300040348ece-cmd/TaskFlow.git
@@ -124,6 +136,18 @@ Open the local URL displayed in the terminal, usually `http://localhost:5173`.
 | PUT | `/api/tasks/:id` | Update a task |
 | DELETE | `/api/tasks/:id` | Delete a task |
 
+## Deployment
+
+TaskFlow is deployed and accessible online.
+
+- **Frontend:** Hosted on Vercel.
+- **Backend:** Hosted on Render.
+- **Database:** MongoDB Atlas.
+
+The deployed frontend communicates with the backend API hosted on Render.
+
+Live application: https://task-flow-kohl-eta.vercel.app/
+
 ## Manual Testing
 
 The following workflows were manually tested:
@@ -137,9 +161,9 @@ The following workflows were manually tested:
 
 Automated tests have not yet been implemented.
 
-## Code-Zero AI Development Experience
+## Code0 AI Development Experience
 
-Code-Zero was used as an AI development assistant during the project.
+Code0 was used as an AI development assistant during the project.
 
 Five development activities were completed:
 
@@ -154,7 +178,7 @@ These five review activities were read-only. Findings were checked against the p
 ## Known Limitations
 
 - Automated tests are not yet implemented.
-- API URLs are hardcoded for local development.
+- API configuration is currently hardcoded rather than centralized using environment variables.
 - Authentication is not implemented.
 - Backend error handling can be improved.
 - Quick status toggle does not currently include every status.
@@ -163,11 +187,11 @@ These five review activities were read-only. Findings were checked against the p
 ## Future Improvements
 
 - Add automated frontend and backend tests.
-- Centralize API configuration.
+- Centralize API configuration using environment variables.
 - Improve error handling and validation.
 - Add user authentication.
 - Improve task filtering and status management.
-- Deploy the application online.
+- Add more task management features.
 
 ## GitHub Repository
 
