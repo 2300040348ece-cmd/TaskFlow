@@ -12,6 +12,20 @@ A full-stack task management application built using the MERN stack (MongoDB, Ex
 - Dashboard statistics for total, pending, in-progress, and completed tasks.
 - Search and filter tasks (where implemented in the current UI).
 
+## Application Screenshots
+
+### 1. TaskFlow Dashboard
+![Dashboard](screenshots/01.dashboard.jpg)
+
+### 2. Add New Task
+![Add Task](screenshots/02.add-task.jpg)
+
+### 3. Edit Task
+![Edit Task](screenshots/03.edit-task.jpg)
+
+### 4. Task Status
+![Task Status](screenshots/04.task-status.jpg)
+
 ## Technology Stack
 
 **Frontend**
@@ -46,6 +60,11 @@ TaskFlow/
 │   │   ├── index.css
 │   │   └── main.jsx
 │   └── package.json
+├── screenshots/
+│   ├── 01.dashboard.jpg
+│   ├── 02.add-task.jpg
+│   ├── 03.edit-task.jpg
+│   └── 04.task-status.jpg
 ├── .gitignore
 └── README.md
 ```
