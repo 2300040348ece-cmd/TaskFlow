@@ -20,7 +20,7 @@ function TaskList({ tasks, onTaskUpdated, onTaskDeleted }) {
   const updateTask = async (id) => {
     try {
       const response = await axios.put(
-        `http://localhost:5000/api/tasks/${id}`,
+        `https://taskflow-backend-uii6.onrender.com/api/tasks/${id}`,
         editForm
       );
 
@@ -37,7 +37,7 @@ function TaskList({ tasks, onTaskUpdated, onTaskDeleted }) {
     }
 
     try {
-      await axios.delete(`http://localhost:5000/api/tasks/${id}`);
+      await axios.delete(`https://taskflow-backend-uii6.onrender.com/api/tasks/${id}`);
       onTaskDeleted(id);
     } catch (error) {
       alert(error.response?.data?.message || "Unable to delete task.");
@@ -50,7 +50,7 @@ function TaskList({ tasks, onTaskUpdated, onTaskDeleted }) {
 
     try {
       const response = await axios.put(
-        `http://localhost:5000/api/tasks/${task._id}`,
+        `https://taskflow-backend-uii6.onrender.com/api/tasks/${task._id}`,
         { status: newStatus }
       );
 
@@ -179,3 +179,4 @@ function TaskList({ tasks, onTaskUpdated, onTaskDeleted }) {
 }
 
 export default TaskList;
+

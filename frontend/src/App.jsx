@@ -18,7 +18,7 @@ function App() {
   const fetchTasks = async () => {
     try {
       setError("");
-      const response = await axios.get("http://localhost:5000/api/tasks");
+      const response = await axios.get("https://taskflow-backend-uii6.onrender.com/api/tasks");
       setTasks(response.data);
     } catch (err) {
       setError("Unable to load tasks. Check your backend connection.");
@@ -189,3 +189,4 @@ function App() {
 }
 
 export default App;
+
