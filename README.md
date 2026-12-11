@@ -1,0 +1,159 @@
+# TaskFlow – Smart Task Manager
+
+A full-stack task management application built using the MERN stack (MongoDB, Express.js, React.js, and Node.js). TaskFlow helps users create, organize, update, and track their daily tasks through a modern dashboard.
+
+## Features
+
+- Create new tasks with title, description, priority, and due date.
+- View all saved tasks.
+- Edit existing tasks.
+- Delete tasks with confirmation.
+- Update task status.
+- Dashboard statistics for total, pending, in-progress, and completed tasks.
+- Search and filter tasks (where implemented in the current UI).
+
+## Technology Stack
+
+**Frontend**
+- React.js
+- Vite
+- Axios
+- CSS
+
+**Backend**
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+
+## Project Structure
+
+```text
+TaskFlow/
+├── backend/
+│   ├── models/
+│   │   └── Task.js
+│   ├── server.js
+│   └── package.json
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── Sidebar.jsx
+│   │   │   ├── TaskForm.jsx
+│   │   │   └── TaskList.jsx
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   ├── index.css
+│   │   └── main.jsx
+│   └── package.json
+├── .gitignore
+└── README.md
+```
+
+## Installation and Setup
+
+### Prerequisites
+- Node.js and npm
+- MongoDB Atlas account or local MongoDB
+- Git
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/2300040348ece-cmd/TaskFlow.git
+cd TaskFlow
+```
+
+### 2. Backend Setup
+
+```bash
+cd backend
+npm install
+```
+
+Create a `.env` file inside the backend folder:
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+```
+
+Start the backend:
+
+```bash
+npm run dev
+```
+
+### 3. Frontend Setup
+
+Open a second terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open the local URL displayed in the terminal, usually `http://localhost:5173`.
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/tasks` | Retrieve all tasks |
+| POST | `/api/tasks` | Create a new task |
+| PUT | `/api/tasks/:id` | Update a task |
+| DELETE | `/api/tasks/:id` | Delete a task |
+
+## Manual Testing
+
+The following workflows were manually tested:
+
+- Creating tasks.
+- Viewing saved tasks.
+- Editing tasks.
+- Deleting tasks.
+- Updating task status.
+- Checking frontend and backend communication with MongoDB.
+
+Automated tests have not yet been implemented.
+
+## Code-Zero AI Development Experience
+
+Code-Zero was used as an AI development assistant during the project.
+
+Five development activities were completed:
+
+1. **Repository Exploration:** Reviewed the MERN architecture, database connection, and CRUD operations.
+2. **Backend Review:** Examined validation rules, API responses, and error handling.
+3. **Frontend Review:** Examined React state management, component communication, and data flow.
+4. **Code Quality Review:** Reviewed project structure, duplicated code, and maintainability.
+5. **Final Testing Review:** Identified missing test cases, potential failures, and reliability improvements.
+
+These five review activities were read-only. Findings were checked against the project files and existing manual tests.
+
+## Known Limitations
+
+- Automated tests are not yet implemented.
+- API URLs are hardcoded for local development.
+- Authentication is not implemented.
+- Backend error handling can be improved.
+- Quick status toggle does not currently include every status.
+- Due dates cannot currently be edited through the edit form.
+
+## Future Improvements
+
+- Add automated frontend and backend tests.
+- Centralize API configuration.
+- Improve error handling and validation.
+- Add user authentication.
+- Improve task filtering and status management.
+- Deploy the application online.
+
+## GitHub Repository
+
+https://github.com/2300040348ece-cmd/TaskFlow
+
+---
+
+**TaskFlow – Organize your work. Track your progress.**
